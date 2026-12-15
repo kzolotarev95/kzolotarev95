@@ -89,102 +89,40 @@
 
 ---
 
-##  Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-###  [luci-app-sub-sync666](https://github.com/kzolotarev95/luci-app-sub-sync666)
-**Podkop Sub v666 — подписки, мониторинг, xHTTP, HY2, URL Test и LuCI UI.**
+### [OWRT Hub](https://github.com/kzolotarev95/luci-app-owrt-remote)
 
-```yaml
-Tech: JavaScript, LuCI, OpenWrt, Shell
-Features:
-  - обработка подписок
-  - URL Test и проверка серверов
-  - xHTTP / HY2 / Hysteria2
-  - retry installer / uninstaller
-```
+Удалённое управление OpenWrt через свой VPS. Веб-панель и Android-приложение показывают состояние роутеров и дают доступ к LuCI и SSH. OWRT Veil служит резервным туннелем.
+
+[Скачать последний релиз](https://github.com/kzolotarev95/luci-app-owrt-remote/releases/latest)
 
 </td>
 <td width="50%" valign="top">
 
-###  [luci-app-owrt-remote](https://github.com/kzolotarev95/luci-app-owrt-remote)
-**OpenWrt Remote Hub — удалённый доступ к OpenWrt через свой VPS.**
+### [ZKS95 VPN](https://github.com/kzolotarev95/zks95-vpn)
 
-```yaml
-Tech: Python, Shell, JavaScript, Xray, VPS
-Features:
-  - карточки роутеров Online / Offline
-  - LuCI через VPS
-  - SSH Web Terminal
-  - HTTPS / firewall automation
-```
+Платформа управления VPN в разработке. В репозитории есть серверная часть на FastAPI, агент для узлов, веб-интерфейс, Telegram-бот и Mini App.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-###  [luci-app-owrt-full-backup](https://github.com/kzolotarev95/luci-app-owrt-full-backup)
-**LuCI web-панель и SSH-утилита для полного бэкапа OpenWrt.**
+### [TG Paid Media](https://github.com/kzolotarev95/luci-app-tg-paidmedia)
 
-```yaml
-Tech: Shell, LuCI, OpenWrt, CGI
-Features:
-  - создание и скачивание архивов
-  - восстановление бэкапов
-  - sysupgrade backup
-  - список пакетов opkg
-```
+Telegram-бот для каталога платного контента на OpenWrt. Управление через LuCI, оплата через Telegram Stars и подключаемые платежи в рублях.
 
 </td>
 <td width="50%" valign="top">
 
-###  [luci-app-max-tg-most](https://github.com/kzolotarev95/luci-app-max-tg-most)
-**Мост сообщений между MAX и Telegram для OpenWrt.**
+### [OpenWrt Full Backup](https://github.com/kzolotarev95/luci-app-owrt-full-backup)
 
-```yaml
-Tech: Shell, LuCI, GREEN-API, Telegram API
-Features:
-  - MAX → Telegram
-  - Telegram → MAX
-  - фото, видео, файлы
-  - polling для CG-NAT
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-###  [luci-theme-protobyzks95](https://github.com/kzolotarev95/luci-theme-protobyzks95)
-**Кастомная тема LuCI на базе Proton2025 с золотым интерфейсом.**
-
-```yaml
-Tech: CSS, JavaScript, LuCI Theme
-Features:
-  - тёмный интерфейс Proton2025
-  - золотые акценты
-  - анимированное имя роутера
-  - кастомный login screen
-```
-
-</td>
-<td width="50%" valign="top">
-
-###  [podkop-telegram-agent](https://github.com/kzolotarev95/podkop-telegram-agent)
-**Telegram-агент для управления Podkop, sing-box и OpenWrt.**
-
-```yaml
-Tech: Shell, Telegram Bot, OpenWrt, Podkop
-Features:
-  - статус роутера и Podkop
-  - просмотр логов из Telegram
-  - reboot и backup OpenWrt
-  - URLTest / VLESS управление
-```
+Панель LuCI и SSH-утилита для резервного копирования OpenWrt. Создаёт и восстанавливает архивы настроек, списка пакетов и overlay.
 
 </td>
 </tr>
